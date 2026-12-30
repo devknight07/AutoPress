@@ -1,0 +1,12 @@
+* text=auto
+
+# Windows batch scripts
+*.bat text eol=crlf
+
+# Linux & macOS shell scripts (must stay LF)
+*.sh text eol=lf
+*.command text eol=lf
+
+# Documentation & license
+*.md text eol=lf
+LICENSE text eol=lf
